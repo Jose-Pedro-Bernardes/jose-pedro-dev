@@ -1,6 +1,11 @@
+"use client";
+
+import { useState } from "react";
 import Image from "next/image";
 
 export function ImersiveBG() {
+  const [straightened, setStraightened] = useState(false);
+
   return (
     <aside
       className="
@@ -29,11 +34,6 @@ export function ImersiveBG() {
           rounded-full
           overflow-hidden
         "
-        style={{
-          maskImage: "radial-gradient(circle, black 50%, transparent 100%)",
-          WebkitMaskImage:
-            "radial-gradient(circle, black 50%, transparent 100%)",
-        }}
       >
         <Image
           src="/assets/eula.jpg"
@@ -42,17 +42,22 @@ export function ImersiveBG() {
           alt="José Pedro Bernardes"
           loading="eager"
           priority
-          className="
-            border-[#c2410c]/20
+          onMouseEnter={() => setStraightened(true)}
+          onTouchStart={() => setStraightened(true)}
+          className={`
+            border-accent/20
             border-solid
             border-[4px]
             w-[80%]
             h-[80%]
             object-cover
-            pointer-events-none
             select-none
-            rotate-[3deg]
-          "
+            transition-transform
+            duration-700
+            ease-out
+            motion-reduce:transition-none
+            ${straightened ? "rotate-0" : "rotate-[3deg]"}
+          `}
         />
       </div>
 
