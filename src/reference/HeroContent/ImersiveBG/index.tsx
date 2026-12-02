@@ -4,7 +4,6 @@ export function ImersiveBG() {
   return (
     <aside
       className="
-        group
         relative
         shrink-0
 
@@ -20,33 +19,6 @@ export function ImersiveBG() {
         hero:mt-5
       "
     >
-      <div
-        className="
-          absolute
-          inset-0
-          rounded-full
-          overflow-hidden
-          opacity-50
-          animate-spin-slow
-          [animation-play-state:paused]
-          group-hover:[animation-play-state:running]
-        "
-        style={{
-          maskImage: "radial-gradient(circle, black 35%, transparent 70%)",
-          WebkitMaskImage: "radial-gradient(circle, black 35%, transparent 70%)",
-        }}
-      >
-        <Image
-          src="/assets/numberbg.png"
-          width={900}
-          height={900}
-          alt=""
-          className="absolute w-full h-full object-cover pointer-events-none select-none"
-          loading="eager"
-          priority
-        />
-      </div>
-
       <div
         className="
           absolute
@@ -71,12 +43,11 @@ export function ImersiveBG() {
           loading="eager"
           priority
           className="
-
-            border-[var(--accent)]/10
+            border-[#c2410c]/20
+            border-solid
             border-[4px]
             w-[80%]
             h-[80%]
-            rounded-full
             object-cover
             pointer-events-none
             select-none
