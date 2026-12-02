@@ -8,6 +8,7 @@ Personal portfolio of José Pedro Bernardes, a Full Stack Developer, built with 
 * React 19
 * TypeScript
 * Tailwind CSS v4
+* Jest v30.5.2
 
 ## 📁 Project Structure
 
