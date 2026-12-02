@@ -356,33 +356,35 @@ export function HeroContent() {
                     rel="noopener noreferrer"
                     aria-label={t.hero.github.ariaLabel}
                     className="
-                    group/button
-                    flex
-                    items-center
-                    justify-center
-                    shrink-0
+                      group/button
+                      flex
+                      items-center
+                      justify-center
+                      shrink-0
 
-                    w-[50px]
-                    h-[50px]
+                      w-[50px]
+                      h-[50px]
 
-                    rounded-[15px]
-                    border
-                    border-[1.5px]
-                    border-[var(--text-primary)]/80
+                      rounded-[15px]
+                      border
+                      border-[1.5px]
+                      border-[var(--text-primary)]/80
 
-                    bg-transparent
+                      bg-transparent
 
-                    transition-all
-                    duration-300
+                      transition-all
+                      duration-300
 
-                    hover:bg-[#2b3137]
-                    hover:border-white
-                    hover:scale-105
-                    hover:shadow-lg
-                    hover:shadow-white/20
+                      hover:bg-[#2b3137]
+                      hover:border-[#2b3137]
+                      dark:hover:border-white
+                      hover:scale-105
+                      hover:shadow-lg
+                      hover:shadow-black/20
+                      dark:hover:shadow-white/20
 
-                    cursor-pointer
-                  "
+                      cursor-pointer
+                    "
                   >
                     <Image
                       src="/assets/githu.png"
@@ -390,11 +392,14 @@ export function HeroContent() {
                       width={30}
                       height={30}
                       className="
-                      opacity-70
-                      transition-all
-                      duration-300
-                      group-hover/button:opacity-100
-                    "
+                        opacity-70
+                        brightness-0
+                        dark:brightness-100
+                        transition-all
+                        duration-300
+                        group-hover/button:opacity-100
+                        group-hover/button:brightness-100
+                      "
                     />
                   </a>
                 </div>
